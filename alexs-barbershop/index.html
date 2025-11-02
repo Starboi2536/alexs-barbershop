@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alex's Barber Shop - Trusted Since 1982</title>
+    <!-- Link to CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#booking">Book Now</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#location">Location</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section with Shop Image -->
+    <section id="home" class="hero">
+        <div class="hero-overlay">
+            <h1>Alex's Barber Shop</h1>
+            <p class="tagline">Trusted Barbershop Since 1982</p>
+            <a href="#booking" class="cta-button">Book Your Appointment</a>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services">
+        <h2>Our Services</h2>
+        <div class="services-grid">
+            
+            <!-- Children Services -->
+            <div class="service-category">
+                <h3>Children</h3>
+                <div class="service-item">
+                    <span class="service-name">Fader Cut Only</span>
+                    <span class="service-price">R50.00</span>
+                </div>
+            </div>
+
+            <!-- Adults Services -->
+            <div class="service-category">
+                <h3>Adults</h3>
+                <div class="service-item">
+                    <span class="service-name">Fader Cut Only</span>
+                    <span class="service-price">R60.00</span>
+                </div>
+                <div class="service-item">
+                    <span class="service-name">Cut and Shave</span>
+                    <span class="service-price">R70.00</span>
+                </div>
+                <div class="service-item">
+                    <span class="service-name">Brush Only</span>
+                    <span class="service-price">R50.00</span>
+                </div>
+                <div class="service-item">
+                    <span class="service-name">Brush and Shave</span>
+                    <span class="service-price">R60.00</span>
+                </div>
+                <div class="service-item">
+                    <span class="service-name">Chiskop Only</span>
+                    <span class="service-price">R50.00</span>
+                </div>
+                <div class="service-item">
+                    <span class="service-name">Chiskop and Shave</span>
+                    <span class="service-price">R60.00</span>
+                </div>
+                <div class="service-item">
+                    <span class="service-name">Ladies Cut</span>
+                    <span class="service-price">R60.00</span>
+                </div>
+                <div class="service-item">
+                    <span class="service-name">Mohawk Only</span>
+                    <span class="service-price">R60.00</span>
+                </div>
+                <div class="service-item">
+                    <span class="service-name">Mohawk and Shave</span>
+                    <span class="service-price">R70.00</span>
+                </div>
+                <div class="service-item">
+                    <span class="service-name">Taper Only</span>
+                    <span class="service-price">R60.00</span>
+                </div>
+                <div class="service-item">
+                    <span class="service-name">Taper and Shave</span>
+                    <span class="service-price">R70.00</span>
+                </div>
+                <div class="service-item">
+                    <span class="service-name">Shave Only</span>
+                    <span class="service-price">R20.00</span>
+                </div>
+                <div class="service-item">
+                    <span class="service-name">Shave and Trim</span>
+                    <span class="service-price">R30.00</span>
+                </div>
+                <div class="service-item">
+                    <span class="service-name">Trim Only</span>
+                    <span class="service-price">R20.00</span>
+                </div>
+                <div class="service-item">
+                    <span class="service-name">Caesar Cut</span>
+                    <span class="service-price">R80.00</span>
+                </div>
+            </div>
+
+            <!-- Senior Services -->
+            <div class="service-category">
+                <h3>Senior (Madala)</h3>
+                <div class="service-item">
+                    <span class="service-name">Hair Cut and Shave</span>
+                    <span class="service-price">R50.00</span>
+                </div>
+                <div class="service-item">
+                    <span class="service-name">Blade Fader</span>
+                    <span class="service-price">R90.00</span>
+                </div>
+                <div class="service-item">
+                    <span class="service-name">Blade Fader and Shave</span>
+                    <span class="service-price">R120.00</span>
+                </div>
+                <div class="service-item">
+                    <span class="service-name">Blade Trim Only</span>
+                    <span class="service-price">R30.00</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section id="booking">
+        <h2>Book Your Appointment</h2>
+        <div class="booking-form">
+            <div class="success-message" id="successMessage">
+                ✓ Thank you! Your booking request has been received. We'll contact you shortly to confirm.
+            </div>
+            <form id="bookingForm">
+                <div class="form-group">
+                    <label for="name">Full Name *</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone Number *</label>
+                    <input type="tel" id="phone" name="phone" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email (Optional)</label>
+                    <input type="email" id="email" name="email">
+                </div>
+
+                <div class="form-group">
+                    <label for="service">Select Service *</label>
+                    <select id="service" name="service" required>
+                        <option value="">Choose a service...</option>
+                        <optgroup label="Children">
+                            <option value="Children - Fader Cut Only - R50">Fader Cut Only - R50</option>
+                        </optgroup>
+                        <optgroup label="Adults">
+                            <option value="Adults - Fader Cut Only - R60">Fader Cut Only - R60</option>
+                            <option value="Adults - Cut and Shave - R70">Cut and Shave - R70</option>
+                            <option value="Adults - Brush Only - R50">Brush Only - R50</option>
+                            <option value="Adults - Brush and Shave - R60">Brush and Shave - R60</option>
+                            <option value="Adults - Chiskop Only - R50">Chiskop Only - R50</option>
+                            <option value="Adults - Chiskop and Shave - R60">Chiskop and Shave - R60</option>
+                            <option value="Adults - Ladies Cut - R60">Ladies Cut - R60</option>
+                            <option value="Adults - Mohawk Only - R60">Mohawk Only - R60</option>
+                            <option value="Adults - Mohawk and Shave - R70">Mohawk and Shave - R70</option>
+                            <option value="Adults - Taper Only - R60">Taper Only - R60</option>
+                            <option value="Adults - Taper and Shave - R70">Taper and Shave - R70</option>
+                            <option value="Adults - Shave Only - R20">Shave Only - R20</option>
+                            <option value="Adults - Shave and Trim - R30">Shave and Trim - R30</option>
+                            <option value="Adults - Trim Only - R20">Trim Only - R20</option>
+                            <option value="Adults - Caesar Cut - R80">Caesar Cut - R80</option>
+                        </optgroup>
+                        <optgroup label="Senior (Madala)">
+                            <option value="Senior - Hair Cut and Shave - R50">Hair Cut and Shave - R50</option>
+                            <option value="Senior - Blade Fader - R90">Blade Fader - R90</option>
+                            <option value="Senior - Blade Fader and Shave - R120">Blade Fader and Shave - R120</option>
+                            <option value="Senior - Blade Trim Only - R30">Blade Trim Only - R30</option>
+                        </optgroup>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="date">Preferred Date *</label>
+                    <input type="date" id="date" name="date" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="time">Preferred Time *</label>
+                    <input type="time" id="time" name="time" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="notes">Additional Notes</label>
+                    <textarea id="notes" name="notes" rows="3" placeholder="Any special requests or notes..."></textarea>
+                </div>
+
+                <button type="submit" class="submit-btn">Book Appointment</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery">
+        <h2>Our Work</h2>
+        <div class="gallery-grid">
+            <div class="gallery-item" style="background-image: url('imagas/interior-1.jpg');">
+
+            </div>
+            <div class="gallery-item" style="background-image: url(imagas/shop-interior-2.jpg);">
+            </div>
+            <div class="gallery-item" style="background-image: url(imagas/shop-interior-3.jpg);">
+                
+            </div>
+            <div class="gallery-item" style="background-image: url(imagas/customercut-1.jpg);">
+                
+            </div>
+            <div class="gallery-item" style="background-image: url(imagas/customercut-2.jpg);">
+                
+            </div>
+            <div class="gallery-item" style="background-image: url(imagas/customercut-3.jpg);">
+                
+            </div>
+            <div class="gallery-item" style="background-image: url(imagas/customercut-4.jpg);">
+                <span></span>
+            </div>
+            <div class="gallery-item" style="background-image: url(imagas/customercut-5.jpg);">
+                <span></span>
+            </div>
+            <div class="gallery-item" style="background-image: url(imagas/customercut-6.jpg);">
+                <span></span>
+            </div>
+            <div class="gallery-item"style="background-image: url(imagas/customercut-7.jpg);">
+                <span></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Section -->
+    <section id="location">
+        <h2>Visit Us</h2>
+            <div class="map-container">
+                <iframe 
+                    src="https://maps.google.com/maps?q=-33.9948272,18.6937446&hl=en&z=17&output=embed"
+                    width="100%" 
+                    height="100%" 
+                    style="border:0;" 
+                    allowfullscreen="" 
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+        <div class="contact-info">
+            <div class="contact-card">
+                <h3>📍 Address</h3>
+                <p>81 London Way<br>Malibu Village<br>Cape Town</p>
+            </div>
+            <div class="contact-card">
+                <h3>🕒 Hours</h3>
+                <p>Monday - Sunday<br>9:00 AM - 8:00 PM</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>Get In Touch</h2>
+        <div class="contact-info">
+            <div class="contact-card">
+                <h3>📞 Call Us</h3>
+                <p><a href="tel:+27846954519">+27 84 695 4519</a></p>
+            </div>
+            <div class="contact-card">
+                <h3>💬 WhatsApp</h3>
+                <p><a href="https://wa.me/27846954519" target="_blank">Chat with us</a></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2024 Alex's Barber Shop. Trusted Since 1982. All rights reserved.</p>
+    </footer>
+
+    <!-- Link to JavaScript file -->
+    <script src="script.js"></script>
+</body>
+</html>
